@@ -186,15 +186,8 @@ CQL is evaluated. It does two things the library does not do by itself:
 | `IMMZD18SPneumococcal2DosesWithBoosterDose/` `Pneumococcal14.4`, `21.4`, `22.4` | 3 | Not established |       | One contained resource where WHO's test case expects two.                                                             |
 | `IMMZD5DTTyphoidContraindications/Typhoid41.1` |     1 | Test            |                                                                           | As above.                                                                                                             |
 
-The same test was also run with the change offered in
-[#9](https://github.com/ohs-foundation/kotlin-fhir-workflow/issues/9) added to the library, on the
-fork's branch
-[`conformance-dv-paths`](https://github.com/dhes/kotlin-fhir-workflow/tree/ca50a5775adb770bae499ec4e0b5ff66a8e01005):
-1,004 test cases pass, and 16 give a number of contained resources that differs from WHO's (the 3
-above and 13 of those that stop at a dynamicValue path here).
-
 WHO's test cases look at the number of contained resources and at the text, so they do not detect
 what [#10](https://github.com/ohs-foundation/kotlin-fhir-workflow/issues/10) and
-[#12](https://github.com/ohs-foundation/kotlin-fhir-workflow/issues/12) describe, and none of them
-reaches [#13](https://github.com/ohs-foundation/kotlin-fhir-workflow/issues/13). Those are noted
-under [PlanDefinition $apply](#plandefinition-apply) above.
+[#12](https://github.com/ohs-foundation/kotlin-fhir-workflow/issues/12) describe. Those, and
+[#13](https://github.com/ohs-foundation/kotlin-fhir-workflow/issues/13), are noted under
+[PlanDefinition $apply](#plandefinition-apply) above.
