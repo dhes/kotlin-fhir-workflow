@@ -167,7 +167,7 @@ The first test, `planDefinitionApply`, applies WHO's PlanDefinitions as they are
 | Test cases                                   | Count | Root cause     | Tracking issue / PR | Note                                                                                                                                  |
 |:---------------------------------------------|------:|:---------------|:--------------------|:--------------------------------------------------------------------------------------------------------------------------------------|
 | All but one                                  | 1,020 | Implementation |                     | "Unsupported expression language: text/cql-identifier". WHO's applicability conditions are in that language (see [Expression languages](#expression-languages)). |
-| `IMMZD5DTTyphoidContraindications/Typhoid41.1` |     1 | Test           |                     | The MedicationRequest in `tests-Typhoid41.1-bundle.json` has no `medication[x]`, which R4 requires, so kotlin-fhir does not read the bundle. |
+| `IMMZD5DTTyphoidContraindications/Typhoid41.1` |     1 | Test           |                     | The test case's bundle is not read.                                                                                                   |
 
 ### With CQL evaluated by the test
 
