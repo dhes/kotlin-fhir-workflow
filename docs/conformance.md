@@ -84,11 +84,10 @@ The specification describes this step under
 | `CommunicationRequest`     | `CommunicationRequest`  | ⚠️     | Copies `profile`.                                                                      |
 | any other                  | `Task`                  | ⚠️     | Copies `profile` and `code`; `description` is the action's, else the ActivityDefinition's. |
 
-Each is ⚠️ for these reasons, which hold for every kind:
+Each is ⚠️ because only some of the ActivityDefinition's elements are copied. For every kind:
 
-- The request's `status` is `active` (`requested` for a Task), where the specification's steps set
-  `draft`. Its `intent` is `proposal` (R4's CommunicationRequest has no `intent`);
-  `ActivityDefinition.intent` is not read.
+- The request's `status` is `active` (`requested` for a Task). Its `intent` is `proposal` (R4's
+  CommunicationRequest has no `intent`); `ActivityDefinition.intent` is not read.
 - The request's id is the action's id, else the ActivityDefinition's. Two actions without an id that
   use one ActivityDefinition give two requests the same id
   ([#10](https://github.com/ohs-foundation/kotlin-fhir-workflow/issues/10)).
