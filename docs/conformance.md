@@ -146,7 +146,7 @@ because of the test case itself (Test).
 ### With CQL
 
 WHO's PlanDefinitions express their logic in CQL. The tests evaluate it with cqframework's CQL
-engine (`org.cqframework` 5.5.0, desktop tests only), plugged into `ExpressionEvaluatorRouter` in
+engine (`org.cqframework` 5.7.0, desktop tests only), plugged into `ExpressionEvaluatorRouter` in
 place of `ElmExpressionEvaluator`, over the package's libraries and value sets. A second test,
 `planDefinitionApplyWithCqlLanguage`, gives WHO's `text/cql-identifier` and `text/cql-expression`
 expressions as `text/cql` before applying them, to show what follows once those languages are
